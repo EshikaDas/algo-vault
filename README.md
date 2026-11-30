@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [1357-apply-discount-every-n-orders](https://github.com/EshikaDas/algo-vault/tree/master/1357-apply-discount-every-n-orders) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/EshikaDas/algo-vault/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/EshikaDas/algo-vault/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/EshikaDas/algo-vault/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
@@ -61,4 +62,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2076-process-restricted-friend-requests](https://github.com/EshikaDas/algo-vault/tree/master/2076-process-restricted-friend-requests) |
+## Hash Table
+|  |
+| ------- |
+| [1357-apply-discount-every-n-orders](https://github.com/EshikaDas/algo-vault/tree/master/1357-apply-discount-every-n-orders) |
+## Design
+|  |
+| ------- |
+| [1357-apply-discount-every-n-orders](https://github.com/EshikaDas/algo-vault/tree/master/1357-apply-discount-every-n-orders) |
 <!---LeetCode Topics End-->
