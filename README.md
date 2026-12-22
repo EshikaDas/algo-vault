@@ -45,6 +45,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2243-calculate-digit-sum-of-a-string](https://github.com/EshikaDas/algo-vault/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/EshikaDas/algo-vault/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/EshikaDas/algo-vault/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/EshikaDas/algo-vault/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3884-first-matching-character-from-both-ends](https://github.com/EshikaDas/algo-vault/tree/master/3884-first-matching-character-from-both-ends) |
 ## Simulation
 |  |
@@ -61,6 +62,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/EshikaDas/algo-vault/tree/master/2567-minimum-score-by-changing-two-elements) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/EshikaDas/algo-vault/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/EshikaDas/algo-vault/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/EshikaDas/algo-vault/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 ## Sorting
@@ -68,6 +70,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/EshikaDas/algo-vault/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/EshikaDas/algo-vault/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/EshikaDas/algo-vault/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/EshikaDas/algo-vault/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/EshikaDas/algo-vault/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 ## Heap (Priority Queue)
@@ -87,6 +90,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [1357-apply-discount-every-n-orders](https://github.com/EshikaDas/algo-vault/tree/master/1357-apply-discount-every-n-orders) |
 | [2295-replace-elements-in-an-array](https://github.com/EshikaDas/algo-vault/tree/master/2295-replace-elements-in-an-array) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/EshikaDas/algo-vault/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Design
 |  |
 | ------- |
@@ -103,4 +107,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2104-sum-of-subarray-ranges](https://github.com/EshikaDas/algo-vault/tree/master/2104-sum-of-subarray-ranges) |
+## Counting
+|  |
+| ------- |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/EshikaDas/algo-vault/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 <!---LeetCode Topics End-->
