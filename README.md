@@ -21,6 +21,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/EshikaDas/algo-vault/tree/master/0319-bulb-switcher) |
+| [0672-bulb-switcher-ii](https://github.com/EshikaDas/algo-vault/tree/master/0672-bulb-switcher-ii) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/EshikaDas/algo-vault/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/EshikaDas/algo-vault/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Dynamic Programming
@@ -119,4 +120,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/EshikaDas/algo-vault/tree/master/0319-bulb-switcher) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0672-bulb-switcher-ii](https://github.com/EshikaDas/algo-vault/tree/master/0672-bulb-switcher-ii) |
+## Depth-First Search
+|  |
+| ------- |
+| [0672-bulb-switcher-ii](https://github.com/EshikaDas/algo-vault/tree/master/0672-bulb-switcher-ii) |
+## Breadth-First Search
+|  |
+| ------- |
+| [0672-bulb-switcher-ii](https://github.com/EshikaDas/algo-vault/tree/master/0672-bulb-switcher-ii) |
 <!---LeetCode Topics End-->
